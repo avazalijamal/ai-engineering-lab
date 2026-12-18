@@ -1,19 +1,30 @@
-# Dərs 1: Eyni nasos, iki yanaşma
+# Dərs 1: Praktiki nümunələr
 
-Bu, kodsuz nümunədir. Ölçülər uydurmadır və real avadanlıq üçün texniki hədd deyil.
+Bütün rəqəmlər tədris üçün uydurulub. Bunlar iş avadanlığı və ya ödəniş sistemi üçün sazlama təlimatı deyil.
 
-| Vaxt | Temperatur | Vibrasiya (mm/s) | Cərəyan (A) |
+## 1. SCADA: eyni nasos, iki yanaşma
+
+| Vaxt | Temperatur | Vibrasiya | Cərəyan |
 | --- | ---: | ---: | ---: |
-| 10:00 | 64 °C | 2 | 6 |
-| 10:10 | 68 °C | 4 | 7 |
-| 10:20 | 73 °C | 7 | 9 |
+| 10:00 | 64°C | 2 mm/s | 6 A |
+| 10:10 | 68°C | 4 mm/s | 7 A |
+| 10:20 | 73°C | 7 mm/s | 9 A |
 
-**Adi avtomatlaşdırma.** Yeganə qayda «temperatur 80 °C-ni keçsə, xəbər ver»dirsə, heç bir sətirdə xəbərdarlıq yaranmır.
+**Hazır qayda:** Temperatur 80°C-ni keçmədiyi üçün xəbərdarlıq yoxdur. **Maşın öyrənməsi:** Sağlam rejimdən öyrənən model birgə dəyişimi qeyri-adi saya bilər. **Qərar:** Bu siqnal operatora yoxlama üçün ötürülə bilər, amma nasazlıq sübut olunmur.
 
-**Maşın öyrənməsi ilə yanaşma.** Məlumatdan öyrədilmiş sistem temperaturu, vibrasiyanı və cərəyanı bir yerdə qiymətləndirə bilər. 10:20-dəki ölçülər sağlam iş rejimində görülən ölçülərdən fərqlidirsə, onu qeyri-adi kimi işarələyə bilər. Bu nəticə avtomatik verilmir: sistemin əsl proqnozu hansı nümunələri gördüyündən və necə sınaqdan keçirildiyindən asılıdır.
+## 2. Ev qiyməti: model rəqəm çıxarır
 
-**Özünü yoxla:** Mühəndis «vibrasiya 6 mm/s-i keçsə, xəbər ver» qaydasını özü yazsa, sistem maşın öyrənməsi istifadə etmiş sayılırmı?
+Məşq üçün sadə əlaqə götür: təxmin = 25 000 AZN + hər kvadratmetr üçün 1 500 AZN. 80 kvadratmetr üçün nəticə 145 000 AZN-dir. Real xətti reqressiyada əmsallar əvvəlki satış nümunələrindən qiymətləndirilir. Burada düstur ancaq ideyanı göstərmək üçün hazır verilib.
 
-**Cavab:** Xeyr. Həddi insan yazıb; bu, yenə hazır qaydadır. Qeyri-adi siqnalın özü də nasosun xarab olduğunu sübut etmir.
+## 3. Pişik: eyni şəkil, iki ayrı tapşırıq
 
-[Dərs qeydi](../../doc/ders-01.md) · [AI kateqoriyalarının diaqramı](../../diagrams/ders-01-ai-xeritesi.drawio)
+- «Şəkildə pişik varmı?» → təsnifat; nəticə bir sinif və ya ehtimaldır.
+- «Şəkildəki pişiklər haradadır?» → obyekt aşkarlama; nəticə hər obyektin mövqeyi ola bilər. Sonra onları saymaq mümkündür.
+
+Qismən örtülü pişikdə tam siluet görünməsə də, dərin görüntü modeli görünən yerli naxışlardan istifadə edə bilər. Görünməyən hissəni tapdığı və ya nəticənin həmişə doğru olduğu mənasına gəlmir.
+
+## 4. Kart ödənişi: risk balı qərar deyil
+
+Eyni model iki əməliyyata 0,82 və 0,60 risk balı verir. Tutaq ki, hədd 0,75-dir. Birinci əməliyyatı yoxlamaya göndərirsən; ikincisini başqa qayda müdaxilə etmirsə buraxırsan. Həddi 0,85 etsən, bu qayda ilə ikisi də yoxlamaya düşməyəcək. **Model dəyişmədi, qərar qaydası dəyişdi.**
+
+[Dərs qeydi](../../doc/ders-01.md) · [AI xəritəsi](../../diagrams/ders-01-ai-xeritesi.drawio)
