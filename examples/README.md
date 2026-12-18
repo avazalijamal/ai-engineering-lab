@@ -8,6 +8,6 @@ Dərslərin kod nümunələri və praktik tapşırıqları bu qovluqda dərs nö
 
 | Dərs | Mövzu | Kod və izah |
 | --- | --- | --- |
-| 1 | Eyni nasos, iki yanaşma | [Kodsuz SCADA nümunəsi](ders-01/README.md) |
+| 1 | SCADA, ev qiyməti, pişik və kart ödənişi | [Praktiki nümunələr](ders-01/README.md) |
 
 Yeni material əlavə olunanda burada onun birbaşa keçidi göstərilir.
