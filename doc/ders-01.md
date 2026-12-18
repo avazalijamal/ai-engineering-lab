@@ -18,6 +18,29 @@ Sistemin ağıllı görünməsi onun insan kimi düşündüyünü və ya dedikl�
 
 Bunlar üç ayrı yanaşmadır; real sistem onları birləşdirə bilər. Məsələn, saat 09:00-da məktubları yoxlamağı başladan hissə avtomatlaşdırmadır. Məktubun spam olub-olmadığını nümunələr əsasında təxmin edən hissə isə AI ola bilər.
 
+## AI harada tətbiq olunur?
+
+| Sahə | Giriş | Nəticə |
+| --- | --- | --- |
+| Səsdən mətnə | Telefona dediyin sözlərin səs yazısı | Yazılı mətn |
+| Zavodda keyfiyyət yoxlaması | Konveyerdəki məhsulun şəkli | Çat və ya cızıq ehtimalı |
+| Kənd təsərrüfatı | Yarpağın şəkli | Ləkənin hansı xəstəliyə oxşaması |
+| Sənaye və SCADA | Temperatur, vibrasiya və cərəyan ölçüləri | Qeyri-adi davranış barədə xəbərdarlıq |
+| Səhiyyə | Rentgen təsviri | Həkimin diqqətini çəkə biləcək şübhəli sahə |
+
+**Eyni SCADA işi, iki yanaşma.** «Temperatur 80°C-ni keçəndə xəbər ver» hazır qaydadır. Başqa sistem temperatur hələ həmin həddə çatmamış, bir neçə sensor göstəricisindəki dəyişikliklərə əsasən davranışın adi rejimdən fərqləndiyini göstərə bilər. Ancaq bir neçə ölçüyə baxmaq sistemi avtomatik AI etmir: həmin ölçülər yenə əl ilə yazılmış qaydalar əsasında da birləşdirilə bilər. Xəbərdarlıq nasazlığın sübutu deyil.
+
+## AI, maşın öyrənməsi və neyron şəbəkələri
+
+- **Süni intellekt (AI)** ən geniş anlayışdır. Öyrənən üsullarla yanaşı, şahmatda gedişlərin axtarılması kimi öyrənməyə əsaslanmayan üsulları da əhatə edə bilər.
+- **Maşın öyrənməsi (Machine Learning, ML)** AI-nin bir qoludur: sistem nümunələrdən öyrənir. Qərar ağacı və neyron şəbəkəsi burada istifadə olunan müxtəlif model ailələridir.
+- **Neyron şəbəkəsi (Neural Network)** maşın öyrənməsində istifadə olunan model ailələrindən biridir. Hər ML modeli neyron şəbəkəsi deyil; hər neyron şəbəkəsi də dərin deyil.
+- **Dərin öyrənmə (Deep Learning)** çoxqatlı neyron şəbəkələri ilə öyrənmə yanaşmasıdır. GPT tipli dil modelləri buna nümunədir.
+
+Bunlar inkişaf pillələri deyil, bir-birinə daxil olan anlayışlardır. **Mətn, görüntü, səs və robotika** isə üsul deyil, tətbiq sahələridir. «Necə işləyir?» sualı üsulu, «Harada istifadə olunur?» sualı tətbiq sahəsini soruşur.
+
+[Redaktə edilə bilən draw.io diaqramı](../diagrams/ders-01-ai-xeritesi.drawio)
+
 ## Praktiki tapşırıq
 
 Aşağıdakı sistemləri **hazır qayda**, **variantları axtarma** və ya **nümunələrdən öyrənmə** kimi ayır. Hər cavaba bir cümlə ilə səbəb yaz.
