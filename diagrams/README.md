@@ -8,6 +8,6 @@ Dərslərin anlayış xəritələri və arxitektura diaqramları bu qovluqda də
 
 | Dərs | Mövzu | Diaqram |
 | --- | --- | --- |
-| 1 | AI, Machine Learning, neyron şəbəkələri və Deep Learning | [AI-nin xəritəsi](ders-01-ai-xeritesi.drawio) |
+| 1 | AI kateqoriyaları və qərar qəbul etmə | [Önizləmə](ders-01-ai-xeritesi.svg) · [Draw.io](ders-01-ai-xeritesi.drawio) |
 
 Yeni material əlavə olunanda burada onun birbaşa keçidi göstərilir.
