@@ -8,6 +8,6 @@ Açıq paylaşım üçün hazırlanmış dərs qeydləri bu qovluqda saxlanılı
 
 | Dərs | Mövzu | Dərs qeydi |
 | --- | --- | --- |
-| — | Hələ material əlavə edilməyib | — |
+| 1 | AI nədir və nə deyil? | [Dərs 1](ders-01.md) |
 
 Yeni material əlavə olunanda burada onun birbaşa keçidi göstərilir.
